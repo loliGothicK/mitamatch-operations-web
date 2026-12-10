@@ -1,186 +1,510 @@
 {
   "prev": [
     {
-      "id": "01M77MRG7Z9B6Z78PH15A8YWFG",
+      "id": "01M97YNZ234M70D9HCJHKHZSPT",
       "type": "memoria"
     },
     {
-      "id": "01M77MRF8Q0TA7E992XSMD9WV2",
+      "id": "01M97YNX3KQX3GNQ7BJQR89MP9",
       "type": "memoria"
     },
     {
-      "id": "01M77MRDA7SAYTVVFY1EC6117J",
+      "id": "01M97YNT5VDGX23GF4XTCF60ZC",
       "type": "memoria"
     },
     {
-      "id": "01M77MRCAZDCP356MEM73YV1E2",
+      "id": "01M97YNS6KVNFJ1FDZ0SZP00WD",
       "type": "memoria"
     },
     {
-      "id": "01M77MRBBQW0EJ7GGKT8YV54C2",
+      "id": "01M97YNP8VAG5T22RC6MTX1YAT",
       "type": "memoria"
     },
     {
-      "id": "01M77MR9D7BC4PXNN3VQ0VRMQT",
+      "id": "01M97YNKB35NECMT0GBMP6ZGWQ",
       "type": "memoria"
     },
     {
-      "id": "01M77MR8DZM6HXV5QCQAN6KWZA",
+      "id": "01M97YNJBVCJGP5AZTG4W3KY03",
       "type": "memoria"
     },
     {
-      "id": "01M77MR7EQNK4VF2KB1N2YQKJF",
+      "id": "01M97YNGDBD8X7AQZ2RKF3P8GM",
       "type": "memoria"
     },
     {
-      "id": "01M77MR5G7XN33FT66QZCKR970",
+      "id": "01M97YNEEVM5E6ND93SDD4487N",
       "type": "memoria"
     },
     {
-      "id": "01M77MR4GZNREWMFZ2QDV7034V",
+      "id": "01M97YNDFKXKYM4J6E9SG0NS1G",
       "type": "memoria"
     },
     {
-      "id": "01M77MR3HQA56Z1HYGKJFSDE4D",
+      "id": "01M97YNCGBZJMC1CVD5FMJ0HWT",
       "type": "memoria"
     },
     {
-      "id": "01M77MR1K7RS88F7AQCZTW29HN",
+      "id": "01M97YNAHVKDWMBJQPE62FYHYA",
       "type": "memoria"
     },
     {
-      "id": "01M77MR0KZSDTKDYHS3JBF1AEH",
+      "id": "01M97YN9JK0S2NW97J50DP520A",
       "type": "memoria"
     },
     {
-      "id": "01M77MQZMQBDEKX5MYZF3DX2AH",
+      "id": "01M97YN6MV5SRTX5D1Z88VAT1T",
       "type": "memoria"
     },
     {
-      "id": "01M77MQXP7787STDJFY3FEJ46X",
+      "id": "01M97YPSDV84AENR99J1XERSAQ",
       "type": "memoria"
     },
     {
-      "id": "01M77MQWPZHR2TQ9H9K2C2NB7M",
+      "id": "01M97YPREKQA7YNMB8QAA1TCES",
       "type": "memoria"
     },
     {
-      "id": "01M77MQVQQZA43HCMG13SYGP98",
+      "id": "01M97YPQFBAZNG8RTAAJM7EAC2",
       "type": "memoria"
     },
     {
-      "id": "01M77MQTRFT7HT9051TZJDFZAV",
+      "id": "01M97YPNGV9VAM1PAVDCB53V20",
       "type": "memoria"
     },
     {
-      "id": "01M77MQSS7GVXV3YA1TT39J21D",
+      "id": "01M97YPMHKQV9ZD0Y7X25ZA5HN",
       "type": "memoria"
     },
     {
-      "id": "01M77MQQTQKMV4MG6WBQJQATKH",
+      "id": "01M97YPKJBCSG0604CH237KB70",
       "type": "memoria"
     },
     {
-      "id": "01M77MQVK0AWNDDHV7Q9R30WZN",
+      "id": "01M97YPHKV9T6TSEK52MGXZD8H",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YPGMKF64AWPB8RTRMY3FM",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YPFNB0V15Y7SKPQ1EWE3T",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YPDPVJNRESACQG1NP03Q6",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YPCQKNS9NR0Q63HKDGK0E",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YPBRBC409W91F7V7MVZAN",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP9SVYBA98NN67XEY24XT",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP8TK0AR5Q4PPTGHXPZ5Y",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP7VBD8GDG7T1K7S225B6",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP5WVPMHEYG4P6EG1XH8W",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP4XK28N9RNA6YVF6KKW0",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP3YB89V1PBJPSA8MG0SB",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP2Z3WGT6YK0WG4117F5P",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP1ZV3APFWMTEJRC924J0",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YP01B6PBW8W7569CMYQMY",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNY2VW9SQE9YHMM0473HM",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNW4B2KFXFHAPS71K2ZCN",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNQ8341DNKQKN8P47P07D",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNN9KN9JTRHYZNCP575DB",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNHCK19G2XJHB81SDW4BF",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YN5NKFZZTNNCC2P0CMC62",
+      "type": "memoria"
+    },
+    {
+      "id": "01M97YNWDG5PMRQXK95BFAF4WT",
       "type": "costume"
     },
     {
-      "id": "01M77MQXHGC6MC7SA372V8FVB5",
+      "id": "01M97YNER0AFH5XJNZBHRZM0FY",
       "type": "costume"
     },
     {
-      "id": "01M77MQKS0XYCJEPYM55PFT7S0",
+      "id": "01M97YN7X8ZNWAKXRQSPZQ9896",
       "type": "costume"
     },
     {
-      "id": "01M77MQNQG9B78HGPFWY42BJD8",
+      "id": "01M97YN8WGY67R07JZCQ1XMTY7",
       "type": "costume"
     },
     {
-      "id": "01M77MQQP04R4YXMK39GQ4M4G4",
+      "id": "01M97YNAV0YE323XE8RP1SNTC8",
       "type": "costume"
     },
     {
-      "id": "01M77MQSMGTHE01ER74YKBRV36",
+      "id": "01M97YNCSGJR2ZK7V89RE05TGT",
       "type": "costume"
+    },
+    {
+      "id": "01M97YNGPG624YC8580FZX5PVS",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YNJN0NC72KTBDKA57QQVE",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YNMKG83JNNJ1QAXWW230J",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YNPJ0CBV42R05J2NXSX52",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YNRGGWMKCPRM6HGB6AQ65",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YNTF09ZN30RD3FNR4R5P7",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YMZ40NXZ659GYRC4HVDG1",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN12GXGY3791FQSPAMFNT",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN6Y0BVF3433QVRTT7WW6",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN4ZG8RZ1W8HWN1MDBW1A",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN3103DMYWKMGQQWBPA1D",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN5YRX4WDGMNSR0HQZ73V",
+      "type": "costume"
+    },
+    {
+      "id": "01M97YN4087C958DXEM7KDA6AE",
+      "type": "costume"
+    },
+    {
+      "id": "01M8KV2NF7FWZBFHA4ZARZYBZS",
+      "type": "weapon"
+    },
+    {
+      "id": "01M8KV2PEFPY1DPJVCK23R8Q9Z",
+      "type": "weapon"
+    },
+    {
+      "id": "01M97YM89Y03CHPT4TJH94QNTK",
+      "type": "weapon"
     }
   ],
   "data": [
     {
-      "id": "01M7SXR9KT7CTTXCVC1ZJT6APX",
+      "id": "01M9G1BSE2Z4WC74F8BCT68G6D",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR8MJJ2GM828C1J0PNA1V",
+      "id": "01M9G1BRETZPT6PGT5WVH9A1R1",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR6P28A7WJKKQFHQK45XW",
+      "id": "01M9G1BMHTTAYXQKX0KYPKAYFK",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR5PTWC1CQVPPFDQFA4BW",
+      "id": "01M9G1BKJJR96J0ZYT94MZAXWH",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR4QJWBYNJW5YM1T8YEDS",
+      "id": "01M9G1BDQ2RXX26WX9AHYNCA3Q",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR2S291EA2TV0CSGMGEA1",
+      "id": "01M9G1B6WAK8S66TFSP2ADCNKF",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR1ST28NVKP0NVHZ7H520",
+      "id": "01M9G1B2ZAPV9GMXN0Y8REER6V",
       "type": "memoria"
     },
     {
-      "id": "01M7SXR0TJ2BAEQMQ5KK1H9CBW",
+      "id": "01M9G1B9T2DZ4PXRKHPVFMH8DD",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQYW29P5T8S3BBXF4MGT0",
+      "id": "01M9G1AZ2AW0X5AQP562FGSCPG",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQXWTMANZ5PJ5E7JCDJF3",
+      "id": "01M9G1AX3T10WPHBW3FKH7RE58",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQWXJSXCV4X098G0ZGM58",
+      "id": "01M9G1AW4J9Y9XX3R0MWSQBFD7",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQTZ26T5KE175FZ6JN57Q",
+      "id": "01M9G1AS6TK624JZGAMW47ZDMZ",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQSZTWZMW9G99E809W83K",
+      "id": "01M9G1AP920RSRCXCEYPTYCEBA",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQS0J0WN5G1R9RN5PQ2WH",
+      "id": "01M9G1AKBAH9QZS1P4PWRTWN13",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQQ22CC3E28FSPHTRV9FN",
+      "id": "01M9G1C08TMPS9T3558KTHPHCR",
       "type": "memoria"
     },
     {
-      "id": "01M7SXQKWGBG9W3X7HBWJZGDSF",
+      "id": "01M9G1BZ9JZ5SM6V8SJQ2864WR",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BYAAE10MR3KQFN838BT1",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BWBTWYHZHK5EV6DRAYAF",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BVCJ0GQ1QFRF7EJT3X65",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BTDAF8QDMCFWMXA6EKY4",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BPGA7HWQZHCS70N8VTPC",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BJKAS2S2MWNSAEY4KRBF",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BHM26DRZ2FQQVD6T9M0W",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BFNJB6P4CT13ZXB90YFH",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BEPAC5MJC9F7J1AP4QAP",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BCQTS97A6Z55DJZPG68M",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1BASARNH8QSY1Z1YR9YC2",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1B8TTDJAEY6D7DSNQEPC8",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1B5X2AS5MYASQWZE5DKPB",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1B3YJXVGF9XMZV7JA5CV3",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1B202PTEP9AS1THWSK0T5",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1B10TYK0G2ZF46F39HZEX",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AY32VPJ00WBT35QQCV9T",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AV5A1RYHE2BBM4F90AYQ",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AQ8AQ1FEVWH6B8T94R7K",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AN9T11YTM812FDEH6C45",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AJC2H4MN93JG0XBGW4AR",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AGDJM5ZN0HT80NECNZVC",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AFEAKFZ5SX1BGPQBHP5P",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AEF2JXNKENNZGHYQGKPY",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1ACGJ8QFDJX7MQ68R9Q0B",
+      "type": "memoria"
+    },
+    {
+      "id": "01M9G1AF9MJ54HRH32PVMHZ8J2",
       "type": "costume"
     },
     {
-      "id": "01M7SXQNV0GJXRD4CFY1RPT1MK",
+      "id": "01M9G1AJ7CVTHRKBFMQ32N832P",
       "type": "costume"
     },
     {
-      "id": "01M7SXQQSG8BMSE6NSA0X1QPJ3",
+      "id": "01M9G1AM5W67SQ8BE5A7H8DDYJ",
       "type": "costume"
     },
     {
-      "id": "01M7SXQSR0P9H2Z9Y2N8QWGYNB",
+      "id": "01M9G1AP4C5S46472HH0BC2PK3",
       "type": "costume"
+    },
+    {
+      "id": "01M9G1AS24RCQ2W11YP66BZVVP",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AV0MWCM0F8Y6DXRJFC7Z",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AWZ49PRXTG1YYY1QTR17",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AYXMW4PWZ9EXQX2G2QTQ",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1B0W4GDNX75P2XPE11F4F",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1B2TM6R5AACWYY159YD6H",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1B6QM5JQSVNRV5HC6B39T",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1B4S4D98R4HWX8AWZ7ZP1",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1A9E4JZ4K34S52ZGTJF56",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1ABCM2FFBMCXE3F63VKHC",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AN54ZSS5PFA0X2VRV7Y1",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AR2WKYHF15C80KWD4FTK",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1ADB4X0Q04DS5Z8BWM5RD",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AEAC8WY6DZSNR87ACQ66",
+      "type": "costume"
+    },
+    {
+      "id": "01M9G1AH84KAJN4T8Z3CXQKA6V",
+      "type": "costume"
+    },
+    {
+      "id": "01M8KV2NF7FWZBFHA4ZARZYBZS",
+      "type": "weapon"
+    },
+    {
+      "id": "01M8KV2PEFPY1DPJVCK23R8Q9Z",
+      "type": "weapon"
+    },
+    {
+      "id": "01M97YM89Y03CHPT4TJH94QNTK",
+      "type": "weapon"
     }
   ]
 }

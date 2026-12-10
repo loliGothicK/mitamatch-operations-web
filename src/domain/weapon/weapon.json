@@ -4651,6 +4651,29 @@
       ]
     },
     {
+      "id": "01M8KV2NF7FWZBFHA4ZARZYBZS",
+      "resourceId": 321,
+      "name": "ブリューナク・スノウFC-01",
+      "maker": "ケルティックデール",
+      "effect": [
+        {
+          "kind": "対ヒュージ",
+          "description": "メモリアスキル効果UP+10%"
+        },
+        {
+          "kind": "レギオンマッチ",
+          "description": "メモリアスキル効果UP+10%"
+        }
+      ],
+      "kind": 1,
+      "status": [
+        10403,
+        10382,
+        9943,
+        9964
+      ]
+    },
+    {
       "id": "01KYPMP7XNS7CJ6JAZT0TY7QN2",
       "resourceId": 73,
       "name": "シャルルマーニュSP.RS",
@@ -4712,9 +4735,9 @@
       ]
     },
     {
-      "id": "01M669GEAVMPXPRZ4BFP1HNM6X",
-      "resourceId": 108,
-      "name": "グングニルカービンSP.IF",
+      "id": "01M6719Z9EGQVEZEKKYEXFQTYR",
+      "resourceId": 80,
+      "name": "グングニルカービンSP.TT",
       "maker": "ユグドラシル",
       "effect": [
         {
@@ -4731,9 +4754,32 @@
       ]
     },
     {
-      "id": "01M6719Z9EGQVEZEKKYEXFQTYR",
-      "resourceId": 80,
-      "name": "グングニルカービンSP.TT",
+      "id": "01M8KV2PEFPY1DPJVCK23R8Q9Z",
+      "resourceId": 335,
+      "name": "クラウ・ソラスV01",
+      "maker": "ケルティックデール",
+      "effect": [
+        {
+          "kind": "対ヒュージ",
+          "description": "メモリアスキル効果UP+10%。メモリア使用時、それが火/風属性メモリアの場合、さらにメモリアスキル効果UP+20%。"
+        },
+        {
+          "kind": "レギオンマッチ",
+          "description": "メモリアスキル効果UP+5%。メモリア使用時、それが火/風属性メモリアの場合、さらにメモリアスキル効果UP+20%。"
+        }
+      ],
+      "kind": 1,
+      "status": [
+        45600,
+        45600,
+        14400,
+        14400
+      ]
+    },
+    {
+      "id": "01M97YM89Y03CHPT4TJH94QNTK",
+      "resourceId": 108,
+      "name": "グングニルカービンSP.IF",
       "maker": "ユグドラシル",
       "effect": [
         {
