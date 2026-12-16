@@ -46,21 +46,18 @@ test.each(
       gvgSkill.description.includes("極大ダメージ") &&
       !gvgSkill.description.includes("超極大ダメージ"),
   ),
-)(
-  ".parseSkill($name)/極大ダメージ",
-  (memoria: any) => {
-    expect(
-      parseSkill({
-        memoriaName: memoria.name,
-        cardType: cardType(memoria.cardType),
-        skill: memoria.gvgSkill,
+)(".parseSkill($name)/極大ダメージ", (memoria: any) => {
+  expect(
+    parseSkill({
+      memoriaName: memoria.name,
+      cardType: cardType(memoria.cardType),
+      skill: memoria.gvgSkill,
+    }),
+  ).toEqual(
+    right(
+      expect.objectContaining({
+        effects: expect.arrayContaining([expect.objectContaining({ amount: "ultraLarge" })]),
       }),
-    ).toEqual(
-      right(
-        expect.objectContaining({
-          effects: expect.arrayContaining([expect.objectContaining({ amount: "ultraLarge" })]),
-        }),
-      ),
-    );
-  },
-);
+    ),
+  );
+});

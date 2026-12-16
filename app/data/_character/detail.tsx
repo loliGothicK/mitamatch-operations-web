@@ -221,10 +221,7 @@ export default function Detail({ name }: { name: string }) {
             flexItem={true}
             sx={{ display: { xs: "none", md: "block" } }}
           />
-          <Divider
-            flexItem={true}
-            sx={{ display: { xs: "block", md: "none" }, width: "100%" }}
-          />
+          <Divider flexItem={true} sx={{ display: { xs: "block", md: "none" }, width: "100%" }} />
 
           {/* info */}
           <Box

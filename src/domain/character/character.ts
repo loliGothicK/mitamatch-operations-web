@@ -55,18 +55,27 @@ const characterSchema = z.object({
   legion: z.string().readonly(),
   garden: z.string().readonly(),
   grade: z.string().readonly(),
-  birthday: z.iso.datetime({ offset: true }).transform((birthday) =>
-    new Date(birthday).toLocaleDateString("ja-JP", {
-      month: "long",
-      day: "numeric",
-    }),
-  ).readonly(),
+  birthday: z.iso
+    .datetime({ offset: true })
+    .transform((birthday) =>
+      new Date(birthday).toLocaleDateString("ja-JP", {
+        month: "long",
+        day: "numeric",
+      }),
+    )
+    .readonly(),
   favorites: z.string().readonly(),
   hates: z.string().readonly(),
   hobby: z.string().readonly(),
   introduction: z.string().readonly(),
-  keyColor: z.string().regex(/^[0-9a-f]{6}$/i).readonly(),
-  subColor: z.string().regex(/^[0-9a-f]{6}$/i).readonly(),
+  keyColor: z
+    .string()
+    .regex(/^[0-9a-f]{6}$/i)
+    .readonly(),
+  subColor: z
+    .string()
+    .regex(/^[0-9a-f]{6}$/i)
+    .readonly(),
   bindRune: z.tuple([runeSpecSchema, runeSpecSchema]).optional().readonly(),
   phantasm: z.boolean().readonly().optional(),
 });
