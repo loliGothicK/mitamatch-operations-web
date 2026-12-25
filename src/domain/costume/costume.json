@@ -2835,6 +2835,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -2941,6 +2957,22 @@
           {
             "jobSkillType": 1,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
           }
         ]
       ],
@@ -4178,6 +4210,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -4286,6 +4334,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -4393,6 +4457,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -4499,6 +4579,22 @@
           {
             "jobSkillType": 1,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
           }
         ]
       ],
@@ -4608,6 +4704,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -4716,6 +4828,22 @@
             "jobSkillType": 1,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
+          }
         ]
       ],
       "specialSkills": [],
@@ -4823,6 +4951,22 @@
           {
             "jobSkillType": 1,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 8000
           }
         ]
       ],
@@ -6652,6 +6796,30 @@
           {
             "jobSkillType": 2,
             "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
           }
         ],
         [
@@ -37501,6 +37669,58 @@
             "jobSkillType": 10,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
+          }
         ]
       ],
       "specialSkills": [],
@@ -37579,38 +37799,54 @@
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 3,
+            "value": 1500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 2000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 2,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 3,
+            "value": 1000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 2,
+            "value": 1500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 2000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 3,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
           }
         ]
       ],
@@ -37687,6 +37923,58 @@
           {
             "jobSkillType": 8,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 3,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 3,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
           }
         ]
       ],
@@ -37767,38 +38055,54 @@
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 5,
+            "value": 1500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 2000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 3,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 1000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 3,
+            "value": 1500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 2000
           }
         ],
         [
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 2500
           },
           {
-            "jobSkillType": 0,
-            "value": 0
+            "jobSkillType": 5,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
           }
         ]
       ],
@@ -37875,6 +38179,58 @@
             "jobSkillType": 8,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
+          }
         ]
       ],
       "specialSkills": [],
@@ -37949,6 +38305,58 @@
           {
             "jobSkillType": 10,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
           }
         ]
       ],
@@ -38026,6 +38434,58 @@
             "jobSkillType": 10,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
+          }
         ]
       ],
       "specialSkills": [],
@@ -38102,6 +38562,58 @@
             "jobSkillType": 9,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
+          }
         ]
       ],
       "specialSkills": [],
@@ -38177,6 +38689,58 @@
           {
             "jobSkillType": 8,
             "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          },
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 2000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 5000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 2500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 2500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 10000
           }
         ]
       ],
@@ -42211,6 +42775,30 @@
             "jobSkillType": 10,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
         ]
       ],
       "specialSkills": [],
@@ -42424,6 +43012,30 @@
           {
             "jobSkillType": 2,
             "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
           }
         ],
         [
@@ -42886,6 +43498,30 @@
           {
             "jobSkillType": 3,
             "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
           }
         ],
         [
@@ -43400,6 +44036,30 @@
             "jobSkillType": 11,
             "value": 1500
           }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
         ]
       ],
       "specialSkills": [],
@@ -43501,6 +44161,30 @@
           {
             "jobSkillType": 2,
             "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 500
+          },
+          {
+            "jobSkillType": 4,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
           }
         ],
         [
@@ -43769,6 +44453,30 @@
           {
             "jobSkillType": 3,
             "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
           }
         ],
         [
@@ -46193,6 +46901,30 @@
             "jobSkillType": 9,
             "value": 50
           }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
         ]
       ],
       "specialSkills": [],
@@ -46304,6 +47036,30 @@
           {
             "jobSkillType": 9,
             "value": 50
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
           }
         ]
       ],
@@ -49468,6 +50224,30 @@
           },
           {
             "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 500
+          },
+          {
+            "jobSkillType": 5,
+            "value": 500
+          },
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
             "value": 1500
           }
         ]
@@ -201435,8 +202215,7 @@
           "requiresAwakening": true
         }
       ],
-      "released_at": "2026-12-19",
-      "phantasm": true
+      "released_at": "2026-12-19"
     },
     {
       "id": "01M9YP0N38CWCH28AAKGDA3HVQ",
@@ -201585,8 +202364,7 @@
           "requiresAwakening": false
         }
       ],
-      "released_at": "2026-12-19",
-      "phantasm": true
+      "released_at": "2026-12-19"
     },
     {
       "id": "01M9YP0J5GK11MMN31ED2ZM77A",
@@ -201859,8 +202637,7 @@
           "requiresAwakening": true
         }
       ],
-      "released_at": "2026-12-19",
-      "phantasm": true
+      "released_at": "2026-12-19"
     },
     {
       "id": "01M9YP0M40G6XGR02YVVQKH9MZ",
@@ -202133,8 +202910,7 @@
           "requiresAwakening": true
         }
       ],
-      "released_at": "2026-12-19",
-      "phantasm": true
+      "released_at": "2026-12-19"
     },
     {
       "id": "01M9YP0P2GV1YJ8NNE8J595JE1",
@@ -202407,8 +203183,7 @@
           "requiresAwakening": true
         }
       ],
-      "released_at": "2026-12-19",
-      "phantasm": true
+      "released_at": "2026-12-19"
     },
     {
       "id": "01M9G1A9E4JZ4K34S52ZGTJF56",
@@ -202682,6 +203457,1396 @@
         }
       ],
       "released_at": "2026-11-30"
+    },
+    {
+      "id": "01MAPNX5YSHY1C636B19NGF6HQ",
+      "uniqueId": "01MAPNXAV1MZ6KHA7M2TD6EFHN",
+      "name": "楓・J・ヌーベル/花詩の割烹衣",
+      "cardType": 4,
+      "rareSkill": {
+        "name": "オリエンスレジスタ",
+        "description": "一定時間、味方全体の攻撃力/防御力をアップする。さらに、CHARM特性のメモリアスキル効果UP、支援、妨害効果を40％アップする。",
+        "note": "味方全体の攻撃力が20%上昇, 味方全体の防御力が20%上昇, CHARM特性のメモリアスキル効果40%上昇, CHARM特性の支援/妨害効果が40%上昇",
+        "effectTime": 35
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 5,
+            "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 400
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 400
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 350
+          },
+          {
+            "jobSkillType": 3,
+            "value": 350
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 600
+          },
+          {
+            "jobSkillType": 3,
+            "value": 850
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 600
+          },
+          {
+            "jobSkillType": 5,
+            "value": 600
+          },
+          {
+            "jobSkillType": 1,
+            "value": 600
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "風属性メモリア効果増加AⅡ",
+          "description": "自身が使用する風属性メモリアのスキル効果3％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "水属性メモリア効果耐性AⅠ",
+          "description": "自身に対する水属性メモリアのダメージ/妨害スキル効果2%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
+    },
+    {
+      "id": "01MAPNX4ZHX68X7E8ZD8K6VETG",
+      "uniqueId": "01MAPNX9VSWV5C62GXEK67K3S1",
+      "name": "王雨嘉/花詩の割烹衣",
+      "cardType": 5,
+      "rareSkill": {
+        "name": "オリエンススケール",
+        "description": "一定時間、敵全体の防御力を極大ダウンする。さらに、被ダメージを10%アップさせる。",
+        "note": "敵全体の防御力が60%低下",
+        "effectTime": 40
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 5,
+            "value": 150
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 400
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 400
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 350
+          },
+          {
+            "jobSkillType": 3,
+            "value": 350
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 600
+          },
+          {
+            "jobSkillType": 3,
+            "value": 850
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 600
+          },
+          {
+            "jobSkillType": 5,
+            "value": 600
+          },
+          {
+            "jobSkillType": 1,
+            "value": 600
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "火属性メモリア効果増加AⅢ",
+          "description": "自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
+    },
+    {
+      "id": "01MAPNX6Y1BEZFH97QT8FSQV4C",
+      "uniqueId": "01MAPNXBT9016KPYEYJ2CRS0M1",
+      "name": "早川弥宏/花詩の割烹衣",
+      "cardType": 2,
+      "rareSkill": {
+        "name": "オリエンスレジスタ",
+        "description": "一定時間、味方全体の攻撃力/防御力をアップする。さらに、CHARM特性のメモリアスキル効果UP、支援、妨害効果を40％アップする。",
+        "note": "味方全体の攻撃力が20%上昇, 味方全体の防御力が20%上昇, CHARM特性のメモリアスキル効果40%上昇, CHARM特性の支援/妨害効果が40%上昇",
+        "effectTime": 35
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 900
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 40
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 1100
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 50
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 300
+          },
+          {
+            "jobSkillType": 4,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 200
+          },
+          {
+            "jobSkillType": 2,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 8,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
+    },
+    {
+      "id": "01MAPNX7X9A481AQN4XP2TBF20",
+      "uniqueId": "01MAPNXCSHJB4RENTXFJV4RVBK",
+      "name": "富永真/花詩の割烹衣",
+      "cardType": 7,
+      "rareSkill": {
+        "name": "オリエンスヘリオスフィア",
+        "description": "一定時間、敵全体の攻撃力/防御力を極大ダウンする。",
+        "note": "敵全体の攻撃力が60%低下, 敵全体の防御力が60%低下",
+        "effectTime": 40
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 900
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 40
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1100
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 50
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 300
+          },
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 200
+          },
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 10,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
+    },
+    {
+      "id": "01MAPNX21SM2MJWVKFZD2A5WG2",
+      "uniqueId": "01MAPNX409YWCGT3MZ1PNE3GF4",
+      "name": "芹沢千香瑠/春詠の衣",
+      "cardType": 6,
+      "rareSkill": {
+        "name": "ヘリオスフィア",
+        "description": "一定時間、敵全体の攻撃力/防御力をダウンする。",
+        "note": "敵全体の攻撃力が10%低下, 敵全体の防御力が10%低下",
+        "effectTime": 35
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 4,
+            "value": 900
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 40
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1100
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 50
+          }
+        ],
+        [
+          {
+            "jobSkillType": 2,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 300
+          },
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 200
+          },
+          {
+            "jobSkillType": 3,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
+    },
+    {
+      "id": "01MAPNX311679677W99T6W7GBY",
+      "uniqueId": "01MAPNX8WHPCYVWWQXA8B2K3SK",
+      "name": "外崎杏花/幸福晴着",
+      "cardType": 4,
+      "rareSkill": {
+        "name": "ルナティックトランサー",
+        "description": "一定時間、自身の攻撃力/防御力が大幅にアップし、その間は敵からの妨害も受けない。ただし、味方からの支援/回復も受けられなくなる。",
+        "note": "自身の攻撃力が30%上昇, 自身の防御力が30%上昇",
+        "effectTime": 50
+      },
+      "jobSkills": [
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 30
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 900
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 40
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 1100
+          }
+        ],
+        [
+          {
+            "jobSkillType": 6,
+            "value": 50
+          }
+        ],
+        [
+          {
+            "jobSkillType": 3,
+            "value": 1000
+          }
+        ],
+        [
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 300
+          },
+          {
+            "jobSkillType": 5,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ],
+        [
+          {
+            "jobSkillType": 1,
+            "value": 200
+          },
+          {
+            "jobSkillType": 3,
+            "value": 200
+          }
+        ],
+        [
+          {
+            "jobSkillType": 9,
+            "value": 1500
+          },
+          {
+            "jobSkillType": 11,
+            "value": 1500
+          }
+        ]
+      ],
+      "specialSkills": [
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅰ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4%DOWN",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1％UP",
+          "requiredLimitBreak": 0,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅱ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.5%DOWN",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅱ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.5％UP",
+          "requiredLimitBreak": 1,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅲ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果4.8%DOWN",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅲ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が1.8％UP",
+          "requiredLimitBreak": 2,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性効果増加Ⅰ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアのスキル効果5％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD風属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する風属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD火属性効果耐性Ⅳ",
+          "description": "[レギオンマッチ]自身に対する火属性メモリアのダメージ/妨害スキル効果5%DOWN",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        },
+        {
+          "name": "AD火属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する火属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": false
+        },
+        {
+          "name": "AD風属性補助発動率増加Ⅳ",
+          "description": "[レギオンマッチ]自身が使用する風属性メモリアの補助スキル発動確率が2％UP",
+          "requiredLimitBreak": 3,
+          "requiresAwakening": true
+        }
+      ],
+      "released_at": "2026-12-31",
+      "phantasm": true
     },
     {
       "id": "01KHXC0BWRMPEC1QN1C1DF325H",
